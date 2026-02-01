@@ -1,0 +1,8 @@
+
+{
+  "name": "VeriFact - Cyberpunk Deepfake & News Analyzer",
+  "description": "A futuristic platform for deepfake detection and fake news verification using Gemini AI and 3D visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
